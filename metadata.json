@@ -1,0 +1,6 @@
+{
+  "name": "Jason Edworthy Party Wall Surveyors",
+  "description": "Premium branded corporate homepage for Jason Edworthy Party Wall Surveyors, specialising in party wall procedures, boundary walls, and private right of way disputes under the Party Wall etc. Act 1996.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
