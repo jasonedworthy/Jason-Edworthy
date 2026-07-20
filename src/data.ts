@@ -25,7 +25,6 @@ export const NAV_LINKS = [
   { name: 'Home', url: 'https://jason-edworthy.co.uk/' },
   { name: 'Party Wall Disputes', url: 'https://jason-edworthy.co.uk/party-walls-disputes/' },
   { name: 'Boundary Walls', url: 'https://jason-edworthy.co.uk/boundary-walls/' },
-  { name: 'Private Right of Way Disputes', url: 'https://jason-edworthy.co.uk/private-right-of-way-disputes/' },
   { name: 'Party Wall Roles', url: 'https://jason-edworthy.co.uk/party-wall-roles/' },
   { name: 'Contact', url: 'https://jason-edworthy.co.uk/contact/' }
 ];
@@ -60,21 +59,6 @@ export const SERVICES: ServiceDetail[] = [
       'Drafting of comprehensive boundary maintenance agreements'
     ],
     iconName: 'Layers'
-  },
-  {
-    id: 'private-right-of-way',
-    title: 'Private Right of Way Disputes',
-    slug: 'private-right-of-way-disputes',
-    url: 'https://jason-edworthy.co.uk/private-right-of-way-disputes/',
-    shortDesc: 'Resolving interference, obstruction, and easement arguments involving shared access ways, passages, and private driveways.',
-    fullDesc: 'Private Right of Way (ROW) disputes often arise when building extensions, fences, or new developments restrict historical access paths, shared alleys, or vehicle turnarounds. While distinct from pure Party Wall matters, they heavily intersect when building works physically obstruct or alter registered easements. We provide meticulous geometric and historical map analysis to resolve right-of-way conflicts impartially before escalating to county court.',
-    keyPoints: [
-      'Forensic easement alignment and access mapping',
-      'Assessment of "substantial interference" thresholds',
-      'Mediation between conflicting private landowners',
-      'Strategic support during extension planning phases'
-    ],
-    iconName: 'Compass'
   },
   {
     id: 'party-wall-roles',

@@ -1,12 +1,11 @@
 import { useState, ComponentType } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SERVICES, ServiceDetail } from '../data';
-import { ShieldAlert, Layers, Compass, Users, CheckCircle, ArrowUpRight, ChevronDown, ChevronUp } from 'lucide-react';
+import { ShieldAlert, Layers, Users, CheckCircle, ArrowUpRight, ChevronDown, ChevronUp } from 'lucide-react';
 
 const iconMap: Record<string, ComponentType<{ className?: string }>> = {
   ShieldAlert,
   Layers,
-  Compass,
   Users
 };
 
@@ -79,7 +78,7 @@ export default function ServicesOverview() {
                         {service.title}
                       </h3>
                       <span className="font-mono text-[9px] text-brand-gold tracking-widest uppercase font-semibold">
-                        Section {service.id === 'party-wall-disputes' ? '10' : service.id === 'boundary-walls' ? '1 & 2' : 'Easements'} Guidance
+                        {service.id === 'party-wall-disputes' ? 'Section 10 Resolution' : service.id === 'boundary-walls' ? 'Section 1 & 2 Repairs' : 'Statutory Appointed Roles'}
                       </span>
                     </div>
                   </div>

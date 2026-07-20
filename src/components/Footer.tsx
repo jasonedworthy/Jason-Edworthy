@@ -62,15 +62,6 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    id="footer-link-row-disputes"
-                    href="https://jason-edworthy.co.uk/private-right-of-way-disputes/"
-                    className="font-sans text-xs sm:text-sm text-slate-400 hover:text-brand-gold transition-colors inline-flex items-center space-x-1"
-                  >
-                    <span>Right of Way Disputes</span>
-                  </a>
-                </li>
-                <li>
-                  <a
                     id="footer-link-roles"
                     href="https://jason-edworthy.co.uk/party-wall-roles/"
                     className="font-sans text-xs sm:text-sm text-slate-400 hover:text-brand-gold transition-colors inline-flex items-center space-x-1"
